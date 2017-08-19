@@ -1,34 +1,52 @@
 当你需要进行跨域访问时，可以使用jsonp，在这里使用jquery中的ajax，写法如下：
 
 $.ajax({
+
  type:'GET',
+
  url:url,
+
  dataType:'jsonp',   //这个是关键，使用了这句代码意味着发起jsonp
+
  success:function(data){
+
      // 数据处理
+
  },
+
  error:function(data){
+
      // 进行报错
+
  }
+
 });
 
 这样做有时能成功，有时不能成功，能成功的情况是接口给你返回的数据类型是jsonp格式的，不能成功的情况是一般接口给你返回的数据类型都是json格式的，这两种格式并不相同，当给你返回json格式时，它虽然确实有数据返回，但是你并不能使用以及操纵它。接口给你返回什么格式的数据是后端开发人员决定的，所以你并没有办法改变
 
 jsonp格式的数据类型：callback函数名({json数据})
+
 json格式的数据类型：{json数据}
 
 遇到这种情况，我们就要使用Jquery的一款插件，ajax-cross-origin
+
 插件的网址是http://www.ajax-cross-origin.com/how.html#s-ajax-cross-origin，这里就可以找到，当你把插件下载下来并引入到你的文件后，只需进行如下代码的书写：
+
 $.ajax({
+
   crossOrigin:true,   //这里是关键，这个时候就不需要写dataType:'jsonp'这句代码了，虽然没有写这句代码，但是它返回的数据类型是jsonp
                         格式的，我原本以为它返回的数据格式是jsonp，数据格式确实是jsonp格式的，但是数据其实是一段js代码
+  
   url:url,
+
   success:function(data){
      // 数据处理
   },
+
   error:function(data){
      // 进行报错
   }
+
 });
 
 这个插件有的时候可以用，有的时候会报错，不是特别稳定，当它返回数据你在控制台打印出来会是一个你以为是对象形式的json格式的数据，其实它是字符串，你需要将它转换为对象（JSON.parse（）），这样就可以通过.的形式获取到属性值
