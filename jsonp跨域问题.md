@@ -91,3 +91,11 @@ if ($handle) {
 
 ?>
 `
+
+HTML文件中要这样写
+
+$('页面中的元素').load('写入上面那些代码的php文件', function(response){
+
+	alert(response);
+
+});
