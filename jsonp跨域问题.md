@@ -30,7 +30,7 @@ json格式的数据类型：{json数据}
 
 遇到这种情况，我们就要使用Jquery的一款插件，ajax-cross-origin
 
-插件的网址是http://www.ajax-cross-origin.com/how.html#s-ajax-cross-origin，这里就可以找到，当你把插件下载下来并引入到你的文件后，只需进行如下代码的书写：
+插件的网址是[http://www.ajax-cross-origin.com](http://www.ajax-cross-origin.com)，这里就可以找到，当你把插件下载下来并引入到你的文件后，只需进行如下代码的书写：
 
 $.ajax({
 
