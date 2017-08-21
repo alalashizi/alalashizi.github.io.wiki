@@ -53,4 +53,28 @@ $.ajax({
 
 其实还有一个关键点，这个插件的关键点在于proxy，研究一下再接着写
 
-使用UPUPW_NP7.0这个软件，它是一个可以运行php文件的环境，在这个文件夹下会有一个vhosts的文件夹，在这个文件夹下会有一个自己域名的文件夹（这个域名是你自己取的，至于这个文件夹是怎么生成的，可能需要配置一下，有点忘记了）你需要把你的html,php文件都放在这个文件夹下
+使用UPUPW_NP7.0这个软件，它是一个可以运行php文件的环境，在这个文件夹下会有一个vhosts的文件夹，vhosts文件夹下会有一个自己域名的文件夹（这个域名是你自己取的，至于这个文件夹是怎么生成的，可能需要配置一下，有点忘记了）你需要把你的html,php文件都放在这个文件夹下
+
+在一个php文件内写入下面的代码：
+
+<?php
+// Set your return content type
+header('Content-type: application/xml');
+
+// Website url to open
+$url = 'http://testapi.jihes.com/goods/category?os_type=1&os_version=10.2&app_version=1.0.0&api_version=2.0.0 
+
+ &device_name=myphone&client_id=83a14e030ad94096b4cdbfc2a94dc203';
+
+// Get that website's content
+$handle = fopen($url, "r");
+
+// If there is something, read and return
+if ($handle) {
+    while (!feof($handle)) {
+        $buffer = fgets($handle, 4096);
+        echo $buffer;
+    }
+    fclose($handle);
+}
+?>
