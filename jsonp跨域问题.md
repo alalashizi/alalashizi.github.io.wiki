@@ -57,7 +57,7 @@ $.ajax({
 
 在一个php文件内写入下面的代码：
 
-<?php
+`<?php
 // Set your return content type
 header('Content-type: application/xml');
 
@@ -78,3 +78,4 @@ if ($handle) {
     fclose($handle);
 }
 ?>
+`
