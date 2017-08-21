@@ -99,3 +99,7 @@ $('页面中的元素').load('写入上面那些代码的php文件', function(re
 	alert(response);
 
 });
+
+访问这个Html页面时要在自己的域名下访问，不能本地文件打开
+
+应该还有一种方法，使用node本地起代理服务器，这样只需在cmd中运行node proxy即可，这样就不需要运行php文件了
