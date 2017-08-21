@@ -58,24 +58,36 @@ $.ajax({
 在一个php文件内写入下面的代码：
 
 `<?php
+
 // Set your return content type
+
 header('Content-type: application/xml');
 
 // Website url to open
+
 $url = 'http://testapi.jihes.com/goods/category?os_type=1&os_version=10.2&app_version=1.0.0&api_version=2.0.0 
 
  &device_name=myphone&client_id=83a14e030ad94096b4cdbfc2a94dc203';
 
 // Get that website's content
+
 $handle = fopen($url, "r");
 
 // If there is something, read and return
+
 if ($handle) {
+
     while (!feof($handle)) {
+
         $buffer = fgets($handle, 4096);
+
         echo $buffer;
+
     }
+
     fclose($handle);
+
 }
+
 ?>
 `
