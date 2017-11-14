@@ -53,6 +53,8 @@ timeout = setTimeout(function () {
 
 [资料2](http://blog.csdn.net/gf771115/article/details/73177153)
 
+现在对上面的那个问题进行解答：上面的那个url是应用宝提供的移动推广链接，因为ios的手机上只有appstore,初步猜测应用宝判断app的流程是这样的，点击进入这个链接的页面后，首先是判断是android还是ios，如果是ios，不管用户有没有安装app，都是即将离开微信，前往appstore，它可以打开appstore，不知道这里面是不是有合作的关系，因为前往appstore后appstore显示出来的下载页是这个app的下载页，之所以这样是因为应用宝没办法读取ios手机系统文件找到app的包，这是ios，至于android，应该是它读取了android手机系统的文件，看是否存在这个包，然后判断是否存在这个app
+
 
 
 
