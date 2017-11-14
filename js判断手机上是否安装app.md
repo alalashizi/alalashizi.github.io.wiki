@@ -49,8 +49,9 @@ timeout = setTimeout(function () {
 
 可是现在还是有个问题没有解决，因为android和ios的包名并不一样，可是现在这个链接上面的包名是android的包名，不过它在ios上也是好使的
 
-参考资料： http://www.cnblogs.com/vipstone/p/7496008.html?utm_source=tuicool&utm_medium=referral
+参考资料： [资料1](http://www.cnblogs.com/vipstone/p/7496008.html?utm_source=tuicool&utm_medium=referral)
 
+[资料2](http://blog.csdn.net/gf771115/article/details/73177153)
 
 
 
