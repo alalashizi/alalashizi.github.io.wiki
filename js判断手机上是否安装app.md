@@ -41,5 +41,17 @@ timeout = setTimeout(function () {
 
 而且这段代码也时而有用时而无用，不清楚是因为和别的代码混合在一起影响了时间的判断，还是因为别的原因，可是使用时间进行判断是否存在app还是存在很大的偶然性，最终在实际的项目中并没有使用这个方式进行是否安装app的判断
 
+其实很多时候判断是否安装app的目的一般都是想如果安装了app就直接打开app，如果没安装就跳下载页，引导用户进行app的下载
+
+不论是andorid还是ios的qq都是可以直接打开app的，可是微信有屏蔽功能，不让你自己启动app，现在项目中采用的方式都是点击的链接是链接到应用宝的一个链接，应用宝是会进行判断，判断是否装有app，如果装有app，它会帮你启动，如果没有会显示应用宝的下载页
+
+应用宝的链接url类似于：http://a.app.qq.com/o/simple.jsp?pkgname=com.jihes.jiheshi
+
+可是现在还是有个问题没有解决，因为android和ios的包名并不一样，可是现在这个链接上面的包名是android的包名，不过它在ios上也是好使的
+
+参考资料： http://www.cnblogs.com/vipstone/p/7496008.html?utm_source=tuicool&utm_medium=referral
+
+
+
 
 
