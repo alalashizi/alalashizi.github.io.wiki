@@ -16,6 +16,10 @@ vuex应该是对组件的状态进行管理，可以进行记录，记录原先�
 
 charles破解版： http://charles.iiilab.com/
 
+3.npm查看全局安装过的包
+
+npm list -g --depth 0
+
 备注：一些与vue无关的网址，只是在做vue的时候用到过
 
 [怎么快速打开电脑上的计算器、记事本、画板](https://jingyan.baidu.com/article/fc07f98919996112ffe519b6.html)
