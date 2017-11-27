@@ -20,6 +20,10 @@ charles破解版： http://charles.iiilab.com/
 
 npm list -g --depth 0
 
+4.css超出一行显示省略号
+
+overflow:hidden;white-space:nowrap;text-overflow:ellipsis;
+
 备注：一些与vue无关的网址，只是在做vue的时候用到过
 
 [怎么快速打开电脑上的计算器、记事本、画板](https://jingyan.baidu.com/article/fc07f98919996112ffe519b6.html)
