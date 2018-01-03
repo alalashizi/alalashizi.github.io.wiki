@@ -35,6 +35,22 @@ this.$nextTick
 
 还没具体的使用过
 
+5.关于数据请求的
+
+在vue中你可以使用jquery,可以使用$.ajax或者其他的进行ajax请求的API，也可以不使用jquery，使用一个vue的插件vue-resource，关于数据请求的，使用它进行数据请求，因为我在其他的方面也需要使用jquery，所以就没有额外的引入这个插件，下面是它的文档
+
+https://github.com/pagekit/vue-resource
+
+6.如果在vue中需要使用滚动，可以使用better-scroll，这个亲测是有效果的，下面的是关于它的参考文章
+
+https://ustbhuangyi.github.io/better-scroll/doc/zh-hans/#better-scroll 是什么
+
+https://zhuanlan.zhihu.com/p/27407024
+
+https://github.com/ustbhuangyi/better-scroll/blob/master/example/pages/examples.vue
+
+
+
 ### 备注：下面的都是一些比较好的文章
 
 1.vue2.0如何嵌套路由？子路由怎么配置? 
