@@ -1,4 +1,4 @@
-最近正在使用vue这个前端框架，已经阅读过基础的知识，也实现了部分代码，因为新的功能是实现使用路由跳转后，再点击返回后又触发路由，重新加载组件，可是这个时候的页面是显示在开始的部分，正常应该是显示在原先浏览的位置，所以需要研究一下，这块涉及到的知识应该是vue-route已经vuex
+最近正在使用vue这个前端框架，已经阅读过基础的知识，也实现了部分代码，因为新的功能是实现使用路由跳转后，返回原页面后还停留在原先的位置，可是现在如果返回就会触发路由，重新加载组件导致页面显示在开始的部分，正常应该是显示在原先浏览的位置，所以需要研究一下，这块涉及到的知识应该是vue-route已经vuex
 
 vue-route是进行页面的路由跳转
 
@@ -6,27 +6,69 @@ vuex应该是对组件的状态进行管理，可以进行记录，记录原先�
 
 下面是与vue有关的知识以及网址
 
-1.vue貌似是不能在style里面使用伪元素，就是::before或者::after
+1.vue貌似是不能在style里面使用伪元素，就是::before或者::after，自己在使用的时候感觉好像并没有效果
 
-2.还有个问题是跟vue无关的，是关于跨域的问题，在前面说的关于跨域的那些里面，是可以借助工具来进行跨域的，例如fiddler，例如charles
+2.关于vue中的this问题
 
-这些都算工具，只需要对它们进行配置，不需要自己额外的写脚本运行脚本，关于charles的配置过程只有一条，当你本地使用80端口访问的时候是只需要一条配置就可以了，当你如果是别的端口，例如8080之类的端口访问，还需要再多一条配置
+this指的就是这个组件VueComponent
 
-关于配置还需要再学习一下，下面的链接是charles破解版的地址（正版有试用期）
+this.$router指的是VueRouter，这个是关于路由信息方面的修改
 
-charles破解版： http://charles.iiilab.com/
+this.$route是可以拿到url的参数的，通过它是可以获取到从别的页面进行路由跳转过来的参数，它和上面的那个虽然只差了一个r，作用却是完全不一样的
 
-3.npm查看全局安装过的包
+3.关于watch这个方法，应该写在哪
 
-npm list -g --depth 0
+就应该写在跟methods平级的地方，写法如下：
 
-4.css超出一行显示省略号
+watch: {
+    $route (to, from) {
+        if(to.name === "xxx") {
+            //...
+        }
+    }
+}
 
-overflow:hidden;white-space:nowrap;text-overflow:ellipsis;
+4.在上面涉及到的那个问题，关于回到原先浏览的位置，还跟两个方法有关：
 
-备注：一些与vue无关的网址，只是在做vue的时候用到过
+scrollBehavior
+this.$nextTick
 
-[怎么快速打开电脑上的计算器、记事本、画板](https://jingyan.baidu.com/article/fc07f98919996112ffe519b6.html)
+还没具体的使用过
 
-[Sublime Text3 常用快捷键必看](http://blog.csdn.net/md1688/article/details/53043525)
+### 备注：下面的都是一些比较好的文章
 
+1.vue2.0如何嵌套路由？子路由怎么配置? 
+
+https://jingyan.baidu.com/article/9c69d48f81ce2313c8024e5a.html
+
+2.下面的这些文章都是跟路由方面有关的
+
+https://segmentfault.com/q/1010000007500840?_ea=1364202
+
+https://jingyan.baidu.com/article/9c69d48f81ce2313c8024e5a.html
+
+https://segmentfault.com/q/1010000007443543
+
+http://www.codes51.com/itwd/4280238.html
+
+https://segmentfault.com/q/1010000009228416
+
+http://blog.csdn.net/wy01272454/article/details/77869442?locationNum=7&fps=1
+
+https://segmentfault.com/q/1010000011478736/a-1020000011479420
+
+3.一个代码示例：
+
+https://github.com/andylei18/vue-shopping
+
+4.一个关于webpack的配置：
+
+https://github.com/zerqu/qingcheng/blob/master/webpack.config.js
+
+5.这个不算技术问题，算课外知识：国内有哪些公司在用Vue.js，有什么心得?
+
+https://www.zhihu.com/question/38213423
+
+6.vue官方组件和库（这个比较有用）
+
+https://github.com/vuejs/awesome-vue
