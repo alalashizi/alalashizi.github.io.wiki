@@ -14,8 +14,12 @@ v-show="this.$route.path=='/index'"
 
 这个问题的具体描述是：父组件通过props传值给子组件，子组件其实是可以接收到的，是父组件传过去的值是undefined，因为父组件传的值并不是写好的一个数字或者是一个字符串，而是下面的这种形式：
 
-`<goods-list type='0' v-bind:category="goodsdetail.category_id" ref='goodslist'></goods-list>`
+`<goods-list type='0' v-bind:category="goodsdetail.category_id"></goods-list>`
 
-当它传值的时候是从一开始的时候就把props的值传了过去，这个时候的数据还没有请求到，所以goodsdetail.category_id就是undefined
+当它传值的时候是从一开始的时候就把props的值传了过去，这个时候的数据还没有请求到，所以goodsdetail.category_id就是undefined，导致下面数据显示的不正确
 
 要想让它有值可能需要考虑别的办法，这个还在思考中
+
+其实这个问题可以描述为：vue父组件通过props传递异步数据向子组件，现在的解决方式是下面的这种办法，这样子是可以有效的，使用v-if进行控制
+
+`<goods-list type='0' v-bind:category="goodsdetail.category_id" v-if='goodsdetail.category_id'></goods-list>`
