@@ -4,6 +4,14 @@
 
 平时存储cookie可以使用jquery.cookie进行存储，在vue里面可以使用vue-cookie进行cookie的存储（[vue-cookie](https://github.com/alfhen/vue-cookie)）
 
+此外还有一些东西：当你请求一个接口的时候，如果在响应头里面有一个字段set-cookie这个字段，浏览器则会自动将该字段的值以cookie的形式存储下来，在请求的时候自己加在请求头上，而且要注意要是想把cookie自动写上的话，请求的域名和你要请求的接口的域名要是一致的，也就是同源的，只有这样才能写上
+
+比如说，我本地使用charles进行跨域，也就是使用它进行配置，设置access-allow的那个字段为*，这样我就可以在本地调用线上的接口，这个时候我的cookie是没法自动写上的，因为我本地是localhost，接口是apiway.jihes.com，这个时候我的cookie是没办法自动写上的，这个时候你还是要借助charles这个工具，将本地的localhost转换成apiway.jihes.com，这样cookie就是可以自动写上的，这个时候你本地访问的地址就是apiway.jihes.com/...
+
+此外还有一个这个方面的文章，有的公司是用这种的
+
+[ 什么是 JWT -- JSON WEB TOKEN](https://www.jianshu.com/p/576dbf44b2ae)
+
 这个是关于cookie的一篇文章，感觉应该还不错
 
 https://www.cnblogs.com/jasonwang2y60/p/6563875.html
