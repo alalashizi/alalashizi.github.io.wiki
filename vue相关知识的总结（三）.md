@@ -15,3 +15,16 @@
 这个是关于cookie的一篇文章，感觉应该还不错
 
 https://www.cnblogs.com/jasonwang2y60/p/6563875.html
+
+2.杂项
+
+在vue中其实也不需要jquery，有的时候使用jquery还会造成一定的混乱，因为其中对于$(this)的指向会有的时候不是你想的那样
+
+这个是vue提供的发送ajax的一个插件，直接npm安装就可以，也是很方便的，这样就不需要$.ajax这个了，下面是它的github按照上面的使用就可以的
+
+https://github.com/pagekit/vue-resource
+
+这个是关于cookie的操作，对于需要存储cookie的时候，使用这个插件也是很方便的，如果存储了取不出来值，很可能是数据类型不对，在存储的时候可以考虑一下JSON.stringify，这样或许可以取到值，下面的是它的github
+
+https://github.com/alfhen/vue-cookie
+
