@@ -30,6 +30,10 @@ http://www.codes51.com/itwd/4280238.html
 
 下面是一片关于这个的详细文章，简单易懂： https://www.cnblogs.com/daiwenru/p/6694530.html
 
+6.父组件调用子组件的属性或者方法
+
+使用ref写在父组件中的子组件的标签上，然后就可以在某个你需要的地方使用 this.$refs.refName.你想要的方法名或者属性名 这样进行操作
+
 
 
 
