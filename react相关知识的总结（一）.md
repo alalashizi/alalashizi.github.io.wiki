@@ -32,7 +32,6 @@ https://www.cnblogs.com/chenguangliang/p/5856701.html
 
 https://www.zhihu.com/question/56820346
 
-读了文章感觉
+读了文章我的理解是：现在前端开发上面如果使用框架的话，大多要搭配webpack这个打包工具进行打包（webpack的打包也主要是对commonJS模块的打包，对模块进行查找依赖进行压缩打包，因为如果对文件进行依赖查找然后合并打包压缩，就肯定要操作文件的，既然操作了文件就要涉及node，因为node里面是提供对文件进行操作的，而node其实也是commonJS的规范的实现，node也是js在服务器端的实现，原来的时候没有node,js就只能在浏览器中使用，操作浏览器中的API进行一些操作，后来出现了node，js就可以操作文件操作模块以及对路径进行操作等等浏览器里不能实现的，还涉及进程之类的属于服务器端的操作），同时还要搭配babel这个转换工具（主要是用来将es6的语法转换为不管是浏览器还是其他环境都能支持的语法），require是属于commonJS这个规范里面的，import是属于es6这个规范里面的，因为使用了babel，其实import最终也是转换为require的
 
-require是commonjs规范的，import是es6的，nodejs是commonjs规范的实现，node算是js在服务器中的实现
 
