@@ -24,3 +24,15 @@ https://www.cnblogs.com/lixuemin/p/5754289.html
 
 5.import 和 require之间的区别
 
+下面的这个文章写的挺好的：
+
+https://www.cnblogs.com/chenguangliang/p/5856701.html
+
+还有一个文章也是很好的：
+
+https://www.zhihu.com/question/56820346
+
+读了文章感觉
+
+require是commonjs规范的，import是es6的，nodejs是commonjs规范的实现，node算是js在服务器中的实现
+
