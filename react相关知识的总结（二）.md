@@ -1,4 +1,4 @@
-1. 关于react中的事件的问题，可以参考看下文档
+1.关于react中的事件的问题，可以参考看下文档
 
 如果使用ES5的语法进行React的编写，在使用事件的时候要注意那个this，你可能需要onChange={this.handelEvent.bind(this)},只有这样的话才可以正确的使用this的指向，否则会报错说是this undefined
 
