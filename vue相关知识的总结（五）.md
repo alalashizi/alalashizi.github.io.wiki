@@ -13,3 +13,7 @@
 这个是关于将vue项目部署在nodejs服务器上的文章： https://segmentfault.com/a/1190000010205995
 
 我看网上说的是可以用nodejs搭建一个web静态资源服务器，这个现在还没有尝试，有机会可以试一下
+
+2.vue的组件生命周期
+
+下面的这个文章说的关于组件周期的很好： http://www.cnblogs.com/chihaiping/p/6390886.html   可以多看看
