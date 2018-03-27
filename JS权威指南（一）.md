@@ -10,6 +10,6 @@
 
 6.创建元素
 
-jquery创建元素的形式很简单，只需要这样$("你要创建的元素标签<div><h1></h1></div>")，就创建好了的，相当于js的document.createElement
+jquery创建元素的形式很简单，只需要这样$("你要创建的元素标签<div></div>")，就创建好了的，相当于js的document.createElement
 
 此外，这种创建方式和innerHTML之间有什么区别
