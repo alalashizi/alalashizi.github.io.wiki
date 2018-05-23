@@ -1,5 +1,5 @@
-`const SearchReturnData = {};
-      // 构成搜索组件的单个个体`
+<pre>const SearchReturnData = {};
+ // 构成搜索组件的单个个体</pre>
 `class SigleComponent extends Component{`
     `constructor(props){`
         `super(props);`
