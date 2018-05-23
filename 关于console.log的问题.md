@@ -1,4 +1,4 @@
-const SearchReturnData = {};
+`const SearchReturnData = {};
 
 // 构成搜索组件的单个个体
 
@@ -23,7 +23,7 @@ class SigleComponent extends Component{
 
         console.log(SearchReturnData);
     }
-
+`
 每次this.props.info都是单独的数据。类似这样的：
 CanNULL:false
 
