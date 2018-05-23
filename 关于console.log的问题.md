@@ -1,18 +1,18 @@
 <pre>const SearchReturnData = {};
- // 构成搜索组件的单个个体</pre>
-`class SigleComponent extends Component{`
-    `constructor(props){`
-        `super(props);`
-        `this.state = {`
-            `info:props.info`
-        `}; `
-    `}`
-    `componentDidMount(){`
-        `console.log(this.props.info)`
-        `SearchReturnData[this.props.info.ReturnData] = this.props.info.DefValue;`
-        `console.log(SearchReturnData);`
-    `}`
-
+ // 构成搜索组件的单个个体
+class SigleComponent extends Component{
+    constructor(props){
+        super(props);
+        this.state = {
+            info:props.info
+        }; 
+    }
+    componentDidMount(){
+        console.log(this.props.info)
+        SearchReturnData[this.props.info.ReturnData] = this.props.info.DefValue;
+        console.log(SearchReturnData);
+    }
+</pre>
 每次this.props.info都是单独的数据。类似这样的：
 CanNULL:false
 
