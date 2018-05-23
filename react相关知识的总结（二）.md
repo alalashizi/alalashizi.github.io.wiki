@@ -8,11 +8,11 @@
 
 _a_.通过&&来控制组件是否显示
 
-b.三木运算符里还可以继续写三木运算符
+_b_.三木运算符里还可以继续写三木运算符
 
-c.this.setState()里面还可以接受上一个state,并进行处理后return出新的state
+_c_.this.setState()里面还可以接受上一个state,并进行处理后return出新的state
 
-d.关于style里面使用三目运算符控制一个属性的值，实现办法：
+_d_.关于style里面使用三目运算符控制一个属性的值，实现办法：
 
 可以这样实现：  <div style={{position:'relative',display:IsSingleLine?'block':'inline-block'}}>
 
