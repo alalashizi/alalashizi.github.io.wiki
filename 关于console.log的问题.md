@@ -12,6 +12,7 @@ class SigleComponent extends Component{
         SearchReturnData[this.props.info.ReturnData] = this.props.info.DefValue;
         console.log(SearchReturnData);
     }
+}
 </pre>
 每次this.props.info都是单独的数据。类似这样的：
 CanNULL:false
