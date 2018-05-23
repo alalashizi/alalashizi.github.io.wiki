@@ -14,31 +14,22 @@ class SigleComponent extends Component{
     }
 }
 </pre>
-每次this.props.info都是单独的数据。类似这样的：
-CanNULL:false
-
+每次this.props.info都是单独的数据。类似这样的，一个一个传进去的：
+<pre>CanNULL:false
 Data:["日", "月", "年"]
-
 DefValue:"日"
-
 ReturnData:"dateType"
-
 Title:"日期方式"
-
 Type:"Select"
-
-可是打印SearchReturnData出来的却是全部的
-
-dateType:"日"
-
+</pre>
+可是打印SearchReturnData出来的却是全部的：
+<pre>dateType:"日"
 idType:undefined
-
 name:"alalshizi"
-
 num:"10"
-
 sex:"男"
+</pre>
 
-解决：
+问题原因：
 
 造成这个问题的主要原因是因为：在控制台看到的console.log打印出来的数据是动态的，当它打印的时候，它是动态获取的数据，所以当它打印的时候这个时候的那个内存地址里已经存满了全部的数据，如果你想看到你想要的那种数据需要使用JSON.stringify这个时候你看到的对象属性就是一个一个增加出来的，因为JSON.stringify转换出来的是字符串，它的地址是直接存储数据的而不是存储一个指针的，就算动态获取到的也是单独的，而不是全部的
