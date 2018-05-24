@@ -17,3 +17,10 @@ _d_.关于style里面使用三目运算符控制一个属性的值，实现办�
 可以这样实现：  <div style={{position:'relative',display:IsSingleLine?'block':'inline-block'}}>
 
 这个里面的变量是不需要用{}括起来的，也不需要将整个的三木运算括起来，只需要这样写就可以实现想要的效果
+
+_e_.异步dispatch的时候会console.log出两次state，一次是最初的state（是由你设定的），一次是已经拿到数据的state（就是你真正想要的数据）
+
+_f_.关于父组件调用子组件方法（ref）：
+
+
+
