@@ -41,3 +41,9 @@ js中的方法：DOMElement.getBoundingClientRect() 可以获取到很多位置�
 }`
 
 感觉是因为switch算是语句，不能直接写的，要写在函数里面，可以直接写在{}里的都是表达式
+
+### 6.MySQL、PostgreSQL
+
+这两个都属于比较主流的数据库，它们之间的差别，有一篇文章写的还蛮好的，这个算是一个小积累吧
+
+https://blog.csdn.net/zhangrunsen1995/article/details/51757035
