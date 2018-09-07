@@ -22,3 +22,11 @@ create-react-app —— react脚手架 不同于以往自己搭建的前端项�
 
 https://www.zhihu.com/question/51888384
 
+### 5.react中img标签的src属性
+
+react中img标签的src属性如果写路径的话，是找不到对应的图片，除非你的图片是放在public下面的，如果图片放在src下面的文件夹里，那你需要使用import将图片引入进来，这样才能找到正确的路径
+
+原因：当你执行npm start之后是会进行webpack打包，如果你是通过import引入进来的话，它会作为一个模块放在正确的目录下，这样就可以找到正确的，打包过后的目录结构下是没有src这个文件夹的，所以你img-src写src有关的路径是找不到图片文件的
+
+
+
