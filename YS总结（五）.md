@@ -1,0 +1,5 @@
+1.关于react中的setState
+
+它的state是会更新的，只不过在它自身方法中使用setState，state会被合并然后一起处理，如果不是在它自身的方法（比如setTimeout之类的原生方法）时它的state是会立刻更新的
+
+setTimeout里面打印state打印出来的是新更新的state，如果直接写在外面不写在回调函数中打印出来的state并不是立即新的值
