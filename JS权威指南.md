@@ -5,3 +5,5 @@
 资料：
 
 https://www-archive.mozilla.org/js/language/E262-3.pdf
+
+http://www.ecma-international.org/publications/standards/Ecma-262.htm
