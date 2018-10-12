@@ -9,3 +9,7 @@ setTimeout里面打印state打印出来的是新更新的state，如果在你执
 https://fb.me/react-event-pooling
 
 node:  https://www.zhihu.com/question/33578075
+
+3.zoom和transform:scale的区别：
+
+https://www.zhangxinxu.com/wordpress/2015/11/zoom-transform-scale-diff/
